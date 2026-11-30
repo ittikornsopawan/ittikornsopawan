@@ -148,10 +148,11 @@ Requirements Analysis · Stakeholder Alignment · Client Consultation · Cross-f
 **System Analyst, Supervisor** · Socket9<br>
 <sub>🗓️ Dec-2024 – Jun-2026</sub>
 
-- Supervised a team of 13 (3 System Analysts and a 10-person development squad) across 10+ projects.
-- Turned business requirements into BPMN workflows, use cases, and technical solutions.
-- Designed system architecture, database schemas, and API specifications across multiple platforms, including event-driven architectures with message queues, from client proposals through implementation.
-- Reviewed the team's technical solutions against business goals and system standards.
+- Supervised a team of 13 (3 System Analysts and a 10-person development squad) across 10+ projects, reviewing their technical solutions against business goals and system standards.
+- Turned business requirements into BPMN workflows, use cases, and technical solutions, checking feasibility with clients, Business Analysts, and developers.
+- Designed system architecture, database schemas, and API specifications across multiple platforms, including event-driven architectures with message queues, and led system design for manufacturing and logistics projects.
+- Supported pre-sales by proposing solutions, defining key features, presenting to clients, and building a RAG proof of concept.
+- Maintained system documentation and knowledge bases for team onboarding, and used Claude, Codex, and Hermes Agent for solution design, documentation, prototyping, and coding.
 
 **System Analyst** · SCB TechX (via 3i-Infotech)<br>
 <sub>🗓️ Sep-2024 – Nov-2024</sub>
@@ -175,6 +176,7 @@ Requirements Analysis · Stakeholder Alignment · Client Consultation · Cross-f
 - Designed multi-cloud ELT data pipelines across AWS, GCP, and Huawei to combine billing data.
 - Defined ELT/ETL workflows and built a mini application to validate business logic before implementation.
 - Improved billing data accuracy from near-zero to over 90% through workflow redesign and validation logic; 190+ of 200+ customer accounts now bill correctly, up from none.
+- Designed database schemas and API specifications for cross-platform integration, and led data modeling and integration work across teams.
 
 **System Analyst & Solution Architect (Pre-sales)** · Buzzebees<br>
 <sub>🗓️ Mar-2022 – Oct-2022</sub>
@@ -183,6 +185,7 @@ Requirements Analysis · Stakeholder Alignment · Client Consultation · Cross-f
 - Supported pre-sales by shaping integration solutions and presenting them to prospective clients.
 - Translated business requirements into technical specifications.
 - Designed standardized integration interfaces and REST APIs, reducing integration errors by 30%+.
+- Evaluated e-commerce APIs for security, performance, and compatibility, and migrated legacy applications from .NET Framework to .NET.
 
 **System Analyst** · GoFive<br>
 <sub>🗓️ Nov-2021 – Feb-2022</sub>
@@ -226,9 +229,10 @@ Requirements Analysis · Stakeholder Alignment · Client Consultation · Cross-f
 <sub>🗓️ Jul-2019 – Jun-2020</sub>
 
 - Gathered workflow requirements from internal users, including organizational structure, approval hierarchy, and approval logic (parallel vs sequential flows).
-- Designed SQL Server database schemas to support workflow state management, approval routing, and process tracking.
-- Designed stored procedures to support K2 BlackPearl integration, covering both query and command operations.
+- Designed SQL Server database schemas and stored procedures to support workflow state management, approval routing, process tracking, and K2 BlackPearl integration.
 - Developed and integrated 8 workflow processes with K2 BlackPearl for role-based approval flows.
+- Built full-stack applications with ASP.NET MVC and SQL Server for the workflow processes.
+- Created technical documentation covering workflow design, database schema, and system integration for development and support teams.
 
 **.NET Full-Stack Developer** · PTT Digital (via Infinite)<br>
 <sub>🗓️ Feb-2019 – Jul-2019</sub>

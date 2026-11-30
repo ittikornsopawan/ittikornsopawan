@@ -131,23 +131,65 @@ Requirements Analysis · Stakeholder Alignment · Client Consultation · Cross-f
 
 ## 💼 Experience
 
-| Period | Role · Company | Highlight |
-| --- | --- | --- |
-| **Aug-2026 – Present** | **Senior System Analyst** · True Universal Communication (via ASC Group) | Own non-telecom features end to end, from requirements through CAB approval to running the production deployment. 5 releases shipped through CAB so far. |
-| **Jul-2026** | **Career Break** · AI Application Development | Built RAG use cases and custom agent harnesses with LangGraph. |
-| **Dec-2024 – Jun-2026** | **System Analyst, Supervisor** · Socket9 | Supervised a team of 13 across 10+ projects, covering the full client cycle from pre-sales to deployment. Led system design for manufacturing and logistics. |
-| **Sep-2024 – Nov-2024** | **System Analyst** · SCB TechX (via 3i-Infotech) | Co-designed a new loan-disbursement structure for BAAC and wrote 10+ API specifications. |
-| **Jun-2024 – Aug-2024** | **Product Technical Solution (Pre-sales)** · NetBay | Led product presentations, demos, and pricing proposals for the i-BOX document-management platform across 4–5 clients. |
-| **Nov-2022 – May-2024** | **Senior System Analyst & Product Owner** · True IDC (AriseIDC) | Raised billing data accuracy from near-zero to over 90%, making 190+ of 200+ accounts billable. |
-| **Mar-2022 – Oct-2022** | **System Analyst & Solution Architect (Pre-sales)** · Buzzebees | Reduced integration errors by 30%+ with standardized REST APIs; migrated legacy apps from .NET Framework to .NET. |
-| **Nov-2021 – Feb-2022** | **System Analyst** · GoFive | Led the integration and migration that centralized data across 3 SaaS products. |
-| **Aug-2021 – Oct-2021** | **System Analyst** · True e-Logistics (via X10) | Designed a last-mile dispatching system organized by cluster and zone. |
-| **Jan-2021 – Jul-2021** | **System Analyst** · True Corporation (via X10) | Delivered a contract-renewal system with personalized offers using DDD and microservices. |
-| **Aug-2020 – Jan-2021** | **System Analyst & Solution Design** · PTG Energy (via APAR) | Defined scope, wireframes, and high-level architecture for an enterprise service-request platform. |
-| **May-2020 – Jul-2020** | **System Analyst & .NET Developer** · Ngern Tid Lor (via Innopia) | Built core .NET Core microservices for Arigator, a car-insurance broker platform. |
-| **Jul-2019 – Jun-2020** | **System Analyst & .NET Developer** · Pruksa Real Estate (via ADI) | Designed and integrated role-based approval workflows with K2 BlackPearl. |
-| **Feb-2019 – Jul-2019** | **.NET Full-Stack Developer** · PTT Digital (via Infinite) | Introduced stored procedures to the team, improving database performance. |
-| **Jul-2016 – Jan-2019** | **.NET Developer** · Hoya Lens Thailand | Built a factory Monitoring system that shows whether every production line is on schedule. |
+- **Senior System Analyst** · True Universal Communication (via ASC Group)<br>
+  <sub>🗓️ Aug-2026 – Present</sub><br>
+  Own non-telecom features end to end, from requirements through CAB approval to running the production deployment. 5 releases shipped through CAB so far.
+
+- **Career Break** · AI Application Development<br>
+  <sub>🗓️ Jul-2026</sub><br>
+  Built RAG use cases and custom agent harnesses with LangGraph.
+
+- **System Analyst, Supervisor** · Socket9<br>
+  <sub>🗓️ Dec-2024 – Jun-2026</sub><br>
+  Supervised a team of 13 across 10+ projects, covering the full client cycle from pre-sales to deployment. Led system design for manufacturing and logistics.
+
+- **System Analyst** · SCB TechX (via 3i-Infotech)<br>
+  <sub>🗓️ Sep-2024 – Nov-2024</sub><br>
+  Co-designed a new loan-disbursement structure for BAAC and wrote 10+ API specifications.
+
+- **Product Technical Solution (Pre-sales)** · NetBay<br>
+  <sub>🗓️ Jun-2024 – Aug-2024</sub><br>
+  Led product presentations, demos, and pricing proposals for the i-BOX document-management platform across 4–5 clients.
+
+- **Senior System Analyst & Product Owner** · True IDC (AriseIDC)<br>
+  <sub>🗓️ Nov-2022 – May-2024</sub><br>
+  Raised billing data accuracy from near-zero to over 90%, making 190+ of 200+ accounts billable.
+
+- **System Analyst & Solution Architect (Pre-sales)** · Buzzebees<br>
+  <sub>🗓️ Mar-2022 – Oct-2022</sub><br>
+  Reduced integration errors by 30%+ with standardized REST APIs; migrated legacy apps from .NET Framework to .NET.
+
+- **System Analyst** · GoFive<br>
+  <sub>🗓️ Nov-2021 – Feb-2022</sub><br>
+  Led the integration and migration that centralized data across 3 SaaS products.
+
+- **System Analyst** · True e-Logistics (via X10)<br>
+  <sub>🗓️ Aug-2021 – Oct-2021</sub><br>
+  Designed a last-mile dispatching system organized by cluster and zone.
+
+- **System Analyst** · True Corporation (via X10)<br>
+  <sub>🗓️ Jan-2021 – Jul-2021</sub><br>
+  Delivered a contract-renewal system with personalized offers using DDD and microservices.
+
+- **System Analyst & Solution Design** · PTG Energy (via APAR)<br>
+  <sub>🗓️ Aug-2020 – Jan-2021</sub><br>
+  Defined scope, wireframes, and high-level architecture for an enterprise service-request platform.
+
+- **System Analyst & .NET Developer** · Ngern Tid Lor (via Innopia)<br>
+  <sub>🗓️ May-2020 – Jul-2020</sub><br>
+  Built core .NET Core microservices for Arigator, a car-insurance broker platform.
+
+- **System Analyst & .NET Developer** · Pruksa Real Estate (via ADI)<br>
+  <sub>🗓️ Jul-2019 – Jun-2020</sub><br>
+  Designed and integrated role-based approval workflows with K2 BlackPearl.
+
+- **.NET Full-Stack Developer** · PTT Digital (via Infinite)<br>
+  <sub>🗓️ Feb-2019 – Jul-2019</sub><br>
+  Introduced stored procedures to the team, improving database performance.
+
+- **.NET Developer** · Hoya Lens Thailand<br>
+  <sub>🗓️ Jul-2016 – Jan-2019</sub><br>
+  Built a factory Monitoring system that shows whether every production line is on schedule.
 
 ## 🚀 Selected Projects
 

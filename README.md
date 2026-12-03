@@ -30,7 +30,7 @@
 
 ## 👋 About
 
-I work where business strategy meets technology delivery, turning complex business needs into solutions that work and results the organization can see.
+I connect business strategy with technology delivery, turning complex business needs into solutions that work and results the organization can see.
 
 **10 years in tech**: 7 as a System Analyst and 3 as a developer, working as a **Technical Product Owner** on enterprise products. I define product requirements and design solutions with business, development, and QA teams. Strong in system design, APIs, databases, and **microservices architecture**, with **hands-on RAG work**, from a client proof of concept at Socket9 to LangGraph agent projects.
 
@@ -41,7 +41,7 @@ I work where business strategy meets technology delivery, turning complex busine
 ## 💬 My Motto
 
 <p align="center">
-  <strong><em>“I believe work isn't just about doing my part — it's about making a difference that truly improves the organization.”</em></strong>
+  <strong><em>“I believe good work has to leave the organization better off. Doing my own part is only the starting point.”</em></strong>
 </p>
 
 ## ✨ What I Bring
@@ -50,7 +50,7 @@ I work where business strategy meets technology delivery, turning complex busine
 | --- | --- | --- |
 | **Business** | Understanding business goals, processes, and opportunities. | **200+** customer accounts' billing owned as Product Owner at True IDC |
 | **Technology** | Designing systems, architectures, data models, and integrations. | **10+** API specifications for BAAC loan disbursement at SCB TechX |
-| **Leadership** | Aligning stakeholders, guiding teams, and moving solutions toward delivery. | **13** people led across **10+** projects at Socket9 |
+| **Leadership** | Getting stakeholders aligned and guiding teams until the solution ships. | **13** people led across **10+** projects at Socket9 |
 
 ## 🧪 Case Study: Making a Billing System Bill Again
 
@@ -146,7 +146,7 @@ Requirements Analysis · Stakeholder Alignment · Client Consultation · Cross-f
 *Built RAG use cases and custom agent harnesses with LangGraph.*
 
 **System Analyst, Supervisor** · Socket9<br>
-<sub>🗓️ Dec-2024 – Jun-2026</sub>
+<sub>🗓️ Dec-2024 – Jul-2026</sub>
 
 - Supervised a team of 13 (3 System Analysts and a 10-person development squad) across 10+ projects, reviewing their technical solutions against business goals and system standards.
 - Turned business requirements into BPMN workflows, use cases, and technical solutions, checking feasibility with clients, Business Analysts, and developers.
@@ -286,7 +286,7 @@ Requirements Analysis · Stakeholder Alignment · Client Consultation · Cross-f
 
 ## 🧠 How I Work
 
-- **Everyone owns the product.** Product decisions aren't only the Product Owner's job. I own mine from the technology side.
+- **Everyone owns the product.** Product decisions belong to the whole team, and I own the technology side of them.
 - **Start from the business outcome.** I ask what should change for the business before I design anything.
 - **Listen first.** I listen to users, teams, and stakeholders before proposing a solution.
 
@@ -296,7 +296,7 @@ Requirements Analysis · Stakeholder Alignment · Client Consultation · Cross-f
   <img src="assets/mediator-desktop.svg" alt="Illustration for the INFP-T Mediator profile" width="80%">
 </p>
 
-<p align="center"><em>I care why the work matters, I listen before I decide, and I work best toward a shared goal.</em></p>
+<p align="center"><em>I care why the work matters and I listen before I decide. I work best toward a shared goal.</em></p>
 
 **Empathetic** · **Idealistic** · **Principled** · **Collaborative** · **Adaptive**
 

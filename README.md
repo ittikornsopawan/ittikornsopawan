@@ -132,7 +132,7 @@ Requirements Analysis · Stakeholder Alignment · Client Consultation · Cross-f
 ## 💼 Experience
 
 **Senior System Analyst** · True Universal Communication (via ASC Group)<br>
-<sub>🗓️ Aug-2026 – Present</sub>
+<sub>🗓️ Aug-2026 – Present · 5 months</sub>
 
 - Own non-telecom products end to end, including True Internet and entertainment services.
 - Gather requirements, then design the solution, database schema, and API specifications, and support developers on requirements and specs throughout development.
@@ -141,12 +141,12 @@ Requirements Analysis · Stakeholder Alignment · Client Consultation · Cross-f
 - Currently delivering The Voice video content in the new unified True / dtac app.
 
 **Career Break** · AI Application Development<br>
-<sub>🗓️ Jul-2026</sub>
+<sub>🗓️ Jul-2026 · 1 month</sub>
 
 *Built RAG use cases and custom agent harnesses with LangGraph.*
 
 **System Analyst, Supervisor** · Socket9<br>
-<sub>🗓️ Dec-2024 – Jul-2026</sub>
+<sub>🗓️ Dec-2024 – Jul-2026 · 1 year 8 months</sub>
 
 - Supervised a team of 13 (3 System Analysts and a 10-person development squad) across 10+ projects, reviewing their technical solutions against business goals and system standards.
 - Turned business requirements into BPMN workflows, use cases, and technical solutions, checking feasibility with clients, Business Analysts, and developers.
@@ -155,7 +155,7 @@ Requirements Analysis · Stakeholder Alignment · Client Consultation · Cross-f
 - Maintained system documentation and knowledge bases for team onboarding, and used Claude, Codex, and Hermes Agent for solution design, documentation, prototyping, and coding.
 
 **System Analyst** · SCB TechX (via 3i-Infotech)<br>
-<sub>🗓️ Sep-2024 – Nov-2024</sub>
+<sub>🗓️ Sep-2024 – Nov-2024 · 3 months</sub>
 
 - Co-designed the new loan-disbursement structure in BAAC's lending system.
 - Wrote 10+ API specifications for disbursement, covering how borrowers draw down approved loans.
@@ -163,14 +163,14 @@ Requirements Analysis · Stakeholder Alignment · Client Consultation · Cross-f
 - Documented every specification with a sequence diagram in PlantUML.
 
 **Product Technical Solution (Pre-sales)** · NetBay<br>
-<sub>🗓️ Jun-2024 – Aug-2024</sub>
+<sub>🗓️ Jun-2024 – Aug-2024 · 3 months</sub>
 
 - Presented i-BOX (e-Tax Invoice, e-Contract / e-Signature, and document storage) to 4–5 prospective clients, explaining how the platform fits their document workflows.
 - Ran live product demos and prepared pricing proposals for each client.
 - Handed qualified opportunities to the sales team for follow-up through to closing.
 
 **Senior System Analyst & Product Owner** · True IDC (AriseIDC)<br>
-<sub>🗓️ Nov-2022 – May-2024</sub>
+<sub>🗓️ Nov-2022 – May-2024 · 1 year 7 months</sub>
 
 - Took on the Product Owner role: gathered requirements from internal users on customer-specific billing processes, and managed the product backlog and roadmap.
 - Designed multi-cloud ELT data pipelines across AWS, GCP, and Huawei to combine billing data.
@@ -179,7 +179,7 @@ Requirements Analysis · Stakeholder Alignment · Client Consultation · Cross-f
 - Designed database schemas and API specifications for cross-platform integration, and led data modeling and integration work across teams.
 
 **System Analyst & Solution Architect (Pre-sales)** · Buzzebees<br>
-<sub>🗓️ Mar-2022 – Oct-2022</sub>
+<sub>🗓️ Mar-2022 – Oct-2022 · 8 months</sub>
 
 - Consulted with clients to understand transaction flows and recommend the most suitable integration approach for feeding transaction data into the loyalty platform for points calculation.
 - Supported pre-sales by shaping integration solutions and presenting them to prospective clients.
@@ -188,7 +188,7 @@ Requirements Analysis · Stakeholder Alignment · Client Consultation · Cross-f
 - Evaluated e-commerce APIs for security, performance, and compatibility, and migrated legacy applications from .NET Framework to .NET.
 
 **System Analyst** · GoFive<br>
-<sub>🗓️ Nov-2021 – Feb-2022</sub>
+<sub>🗓️ Nov-2021 – Feb-2022 · 4 months</sub>
 
 - System Analyst for several SaaS product teams, including empeo; technical lead and main contact for developers.
 - Led the cross-product integration and data migration that centralized data for 3 SaaS products (empeo, Venio, and Salebear).
@@ -196,14 +196,14 @@ Requirements Analysis · Stakeholder Alignment · Client Consultation · Cross-f
 - Reviewed solution designs with developers and revised them from their feedback, then confirmed the final spec before it entered the sprint.
 
 **System Analyst** · True e-Logistics (via X10)<br>
-<sub>🗓️ Aug-2021 – Oct-2021</sub>
+<sub>🗓️ Aug-2021 – Oct-2021 · 3 months</sub>
 
 - Designed the system and operating process for last-mile delivery dispatching.
 - Modeled the dispatch structure as a cluster → zone → driver hierarchy, with zones mapped to Bangkok districts, so jobs reach the right driver in each area.
 - Wrote the specifications and handed them to the developers.
 
 **System Analyst** · True Corporation (via X10)<br>
-<sub>🗓️ Jan-2021 – Jul-2021</sub>
+<sub>🗓️ Jan-2021 – Jul-2021 · 7 months</sub>
 
 - Turned business requirements into tickets and API specifications, using Domain-Driven Design (DDD) and microservices architecture.
 - Designed and delivered a contract renewal system with personalized, promotion-based offers for True Online and TrueMove H.
@@ -211,7 +211,7 @@ Requirements Analysis · Stakeholder Alignment · Client Consultation · Cross-f
 - Led Scrum ceremonies (grooming, planning, and review) for a team of 10+.
 
 **System Analyst & Solution Design** · PTG Energy (via APAR)<br>
-<sub>🗓️ Aug-2020 – Jan-2021</sub>
+<sub>🗓️ Aug-2020 – Jan-2021 · 6 months</sub>
 
 - Analyzed requirements for an enterprise service-request system covering 10+ request types, from submission to approval workflows.
 - Acted as Business Analyst, presenting the proposed system scope and features to stakeholders.
@@ -219,14 +219,14 @@ Requirements Analysis · Stakeholder Alignment · Client Consultation · Cross-f
 - Drafted the high-level solution architecture on Angular and Spring Boot, and presented it to the security team for review.
 
 **System Analyst & .NET Developer** · Ngern Tid Lor (via Innopia)<br>
-<sub>🗓️ May-2020 – Jul-2020</sub>
+<sub>🗓️ May-2020 – Jul-2020 · 3 months</sub>
 
 - Developed the Lead, Quotation, and Policy .NET Core microservices for Arigator, a car-insurance broker platform.
 - Built a quotation comparison flow that lets brokers pick up to 5 suitable plans for each lead, from the same or different insurers, and present them to the customer side by side.
 - Implemented commission-based discounting: a broker can give up part of their own commission to offer the customer a discount.
 
 **System Analyst & .NET Developer** · Pruksa Real Estate (via ADI)<br>
-<sub>🗓️ Jul-2019 – Jun-2020</sub>
+<sub>🗓️ Jul-2019 – Jun-2020 · 1 year</sub>
 
 - Gathered workflow requirements from internal users, including organizational structure, approval hierarchy, and approval logic (parallel vs sequential flows).
 - Designed SQL Server database schemas and stored procedures to support workflow state management, approval routing, process tracking, and K2 BlackPearl integration.
@@ -235,7 +235,7 @@ Requirements Analysis · Stakeholder Alignment · Client Consultation · Cross-f
 - Created technical documentation covering workflow design, database schema, and system integration for development and support teams.
 
 **.NET Full-Stack Developer** · PTT Digital (via Infinite)<br>
-<sub>🗓️ Feb-2019 – Jul-2019</sub>
+<sub>🗓️ Feb-2019 – Jul-2019 · 6 months</sub>
 
 - Built full-stack features for the asset module of an online Access Control system: an asset registry showing each item's location and contact person, repair requests for damaged assets, and asset claims.
 - Developed the frontend with Bootstrap 4 and jQuery, calling ASP.NET MVC (C#) controllers as web APIs.
@@ -244,7 +244,7 @@ Requirements Analysis · Stakeholder Alignment · Client Consultation · Cross-f
 - Worked with the System Analyst to clarify requirements and screen behavior, and supported UAT, defect fixing, and production releases.
 
 **.NET Developer** · Hoya Lens Thailand<br>
-<sub>🗓️ Jul-2016 – Jan-2019</sub>
+<sub>🗓️ Jul-2016 – Jan-2019 · 2 years 7 months</sub>
 
 - Built a production Monitoring system with ASP.NET MVC (C#) and jQuery that tracks output on every production line against the production plan.
 - Developed internal service-request applications with task-based approval workflows on the intra-mart BPM platform.
